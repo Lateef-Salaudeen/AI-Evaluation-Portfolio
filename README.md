@@ -1,6 +1,6 @@
 # AI Evaluation Portfolio
 
-This repository demonstrates my ability to evaluate AI-generated responses.
+This repository shows how I evaluate AI-generated responses: I check the facts, score the answer, explain my reasons, and suggest a better answer or a better prompt.
 
 ## Skills
 
@@ -10,20 +10,20 @@ This repository demonstrates my ability to evaluate AI-generated responses.
 - Fact Checking
 - Quality Scoring
 
-## Example
+## How I score
 
-Prompt:
+I use five criteria: accuracy, clarity, completeness, instruction following and safety. See [RUBRIC.md](RUBRIC.md).
 
-Explain cloud computing.
+## Examples
 
-Evaluation:
+| # | Example | Main finding | Verdict |
+| --- | --- | --- | --- |
+| 1 | [Cloud computing](examples/01-cloud-computing.md) | Correct, but no example or service models | Good |
+| 2 | [HTTPS fact check](examples/02-https-fact-check.md) | False claim that HTTPS means a site is safe | Needs correction |
+| 3 | [Discount and tax math](examples/03-discount-and-tax-math.md) | Tax calculated on the wrong price | Fail |
+| 4 | [Wi-Fi safety request](examples/04-wifi-safety-request.md) | Safely refuses and offers real options | Good |
+| 5 | [Format instructions](examples/05-format-instructions.md) | Wrong number of bullets, one too long | Fail |
 
-Accuracy: 9/10
+## A note on the examples
 
-Clarity: 9/10
-
-Completeness: 8/10
-
-Suggested Improvement:
-
-Include a simple real-world example and explain the different cloud service models.
+The AI responses in these examples were written for practice. Some contain deliberate mistakes so I can show how I find them. I plan to add evaluations of real model answers over time.
